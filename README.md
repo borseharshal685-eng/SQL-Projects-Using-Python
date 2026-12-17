@@ -1,35 +1,37 @@
 # SQL Projects Using Python
 
-A portfolio project demonstrating relational database fundamentals and practical SQL analysis with Python, SQLite, Pandas, and Jupyter Notebook.
+A hands-on portfolio project demonstrating **SQL and Python** for relational database management, data preparation, querying, and business analysis.
 
+## Languages and technologies
 
-# SQL By Python Project
+- **SQL** — SQLite queries, joins, filtering, grouping, aggregations, INSERT, UPDATE, DELETE
+- **Python** — data loading, database connection, automation, and analysis
+- **Libraries/tools** — Pandas, SQLite, Jupyter Notebook
 
-## Project Screenshots
+## Project screenshots
 
-### 1. SQL Queries Output
-![SQL Output](Screenshots/sql-output.png)
+### QuickCart analysis dashboard
+![QuickCart analysis preview](screenshots/quickcart-analysis-preview.svg)
 
-### 2. Python Output
-![Python Output](Screenshots/python-output.png)
+### SQL query output
+![SQL query output](screenshots/sql-output.svg)
 
-### 3. Data Analysis
-![Data Analysis](Screenshots/analysis.png)
-<img src="Screenshots/sql-output.png" width="700">
+### Python and Pandas output
+![Python output](screenshots/python-output.svg)
 
 ## Project highlights
 
 ### QuickCart — E-commerce SQL Analysis
-- Anonymized customer, orders, and products CSV source files
-- Jupyter notebooks for loading data and SQL/Pandas analysis
-- SQLite joins, aggregations, filtering, grouping, and business questions
-- Reproducible database build script and reusable SQL query examples
-- Visual preview generated from the sample dataset
+- Customer, order, and product CSV datasets (customer display names pseudonymized)
+- SQLite database and Jupyter notebooks
+- SQL joins, filtering, grouping, aggregate functions, and business questions
+- Python and Pandas for loading, cleaning, joining, and summarizing data
+- Reusable SQL examples and a database rebuild script
 
-**Sample snapshot:** 160 orders, 40 customers, and 24 products. Gross sales are calculated as quantity × product price; use the notebook's cleaning steps before interpreting final sales. This is illustrative sample-data analysis, not audited business revenue.
+**Dataset snapshot:** 160 orders, 40 customers, and 24 products. Sales metrics are calculated from quantity × product price with the discount applied; they are sample-data estimates, not audited revenue.
 
 ### SQL Basics with Python
-A Jupyter notebook demonstrating SQLite connectivity, table creation, INSERT, SELECT, UPDATE, DELETE, and Pandas integration.
+A separate notebook demonstrating SQLite connectivity, table creation, INSERT, SELECT, UPDATE, DELETE, and Pandas integration.
 
 ## Repository structure
 
@@ -47,6 +49,8 @@ sql-basics/
   sql.ipynb
 screenshots/
   quickcart-analysis-preview.svg
+  sql-output.svg
+  python-output.svg
 requirements.txt
 .gitignore
 ```
@@ -59,25 +63,25 @@ cd SQL-Projects-Using-Python
 python -m venv .venv
 ```
 
-Windows PowerShell activation:
+Windows PowerShell:
 ```powershell
 .venv\\Scripts\\Activate.ps1
 ```
 
-Install and launch:
+Install dependencies and launch Jupyter:
 ```bash
 python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-To rebuild the QuickCart SQLite database from CSV files:
+Rebuild the QuickCart database from CSV files:
 ```bash
 cd quickcart
 python build_database.py
 ```
 
-## Data privacy and reproducibility
-Customer display names in the public sample are pseudonymized. The SQLite database is reproducible from the CSV source files and build script. The original assignment PDF is not included because redistribution permission has not been confirmed.
+## Data privacy
+Customer display names in the public sample are pseudonymized. The database can be rebuilt from the CSV sources and script. The original assignment PDF is excluded because redistribution permission has not been confirmed.
 
 ## Author
 **Borse Harshal** · [GitHub profile](https://github.com/borseharshal685-eng)
