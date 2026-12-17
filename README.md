@@ -2,7 +2,20 @@
 
 A portfolio project demonstrating relational database fundamentals and practical SQL analysis with Python, SQLite, Pandas, and Jupyter Notebook.
 
-![QuickCart analysis preview](https://raw.githubusercontent.com/borseharshal685-eng/SQL-Projects-Using-Python/main/screenshots/quickcart-analysis-preview.svg)
+
+# SQL By Python Project
+
+## Project Screenshots
+
+### 1. SQL Queries Output
+![SQL Output](Screenshots/sql-output.png)
+
+### 2. Python Output
+![Python Output](Screenshots/python-output.png)
+
+### 3. Data Analysis
+![Data Analysis](Screenshots/analysis.png)
+<img src="Screenshots/sql-output.png" width="700">
 
 ## Project highlights
 
