@@ -10,6 +10,11 @@ A hands-on portfolio project demonstrating **SQL and Python** for relational dat
 
 **SQL is a core part of this project**, not just a supporting tool: the notebooks execute SQL statements through SQLite and the repository includes standalone SQL scripts.
 
+### SQL usage snapshot
+- **2 standalone SQL files**: `quickcart/queries.sql` and `sql-basics/quickcart_sql_analysis.sql`
+- **48 SELECT statements** across these scripts, covering exploration, data-quality checks, filtering, sorting, aggregation, GROUP BY / HAVING, INNER JOIN / LEFT JOIN, and sales analysis
+- Additional SQL examples include `CREATE TABLE`, `INSERT`, and `UPDATE`; a sample `DELETE` is included as a commented example.
+
 ## Project screenshots
 
 ### QuickCart analysis dashboard
