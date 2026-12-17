@@ -1,0 +1,25 @@
+product_id,product_name,category,price,stock_quantity
+P001,Wireless Mouse,Electronics,799,85
+P002,Bluetooth Speaker,Electronics,2499,40
+P003,USB-C Charger,electronics,1299,65
+P004,Smart Watch,Electronics,4999,28
+P005,Laptop Stand,Electronics,1599,50
+P006,Men's T-Shirt,Clothing,699,120
+P007,Women's Kurti,Clothing,1299,75
+P008,Running Shoes,Clothing,2199,45
+P009,Denim Jeans,clothing,1799,60
+P010,Mixer Grinder,Home & Kitchen,3499,32
+P011,Water Bottle,Home & Kitchen,499,100
+P012,Non-Stick Pan,Home & Kitchen,1499,48
+P013,Storage Container Set,Home & Kitchen,899,70
+P014,Face Wash,Beauty,349,90
+P015,Hair Dryer,Beauty,1899,35
+P016,Skin Care Kit,beauty,2499,25
+P017,Yoga Mat,Sports,999,55
+P018,Cricket Bat,Sports,2999,30
+P019,Skipping Rope,Sports,399,80
+P020,Python for Data Analysis,Books,799,42
+P021,SQL Basics,Books,599,50
+P022,Data Analytics Handbook,Books,999,38
+P023,Wireless Earbuds,Electronics,3299,34
+P024,Backpack,Clothing,1499,58
