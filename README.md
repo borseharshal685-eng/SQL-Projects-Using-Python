@@ -8,6 +8,8 @@ A hands-on portfolio project demonstrating **SQL and Python** for relational dat
 - **Python** — data loading, database connection, automation, and analysis
 - **Libraries/tools** — Pandas, SQLite, Jupyter Notebook
 
+**SQL is a core part of this project**, not just a supporting tool: the notebooks execute SQL statements through SQLite and the repository includes standalone SQL scripts.
+
 ## Project screenshots
 
 ### QuickCart analysis dashboard
@@ -28,6 +30,10 @@ A hands-on portfolio project demonstrating **SQL and Python** for relational dat
 - Python and Pandas for loading, cleaning, joining, and summarizing data
 - Reusable SQL examples and a database rebuild script
 
+**SQL scripts:**
+- [QuickCart SQL queries](quickcart/queries.sql)
+- [SQL practice and analysis script](sql-basics/quickcart_sql_analysis.sql)
+
 **Dataset snapshot:** 160 orders, 40 customers, and 24 products. Sales metrics are calculated from quantity × product price with the discount applied; they are sample-data estimates, not audited revenue.
 
 ### SQL Basics with Python
@@ -47,6 +53,7 @@ quickcart/
   queries.sql
 sql-basics/
   sql.ipynb
+  quickcart_sql_analysis.sql
 screenshots/
   quickcart-analysis-preview.svg
   sql-output.svg
