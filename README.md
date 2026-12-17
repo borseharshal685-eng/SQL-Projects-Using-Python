@@ -1,14 +1,22 @@
 # SQL Projects Using Python
 
-A hands-on learning repository for practicing SQL and database operations with Python.
+A portfolio project demonstrating relational database fundamentals and practical SQL analysis with Python, SQLite, Pandas, and Jupyter Notebook.
 
-## Projects
+![QuickCart analysis preview](screenshots/quickcart-analysis-preview.svg)
 
-### QuickCart SQL Analysis
-An e-commerce practice project using SQLite, SQL, Python, and Pandas. It includes customer, order, and product CSV sources, a database-loading notebook, and an analysis notebook.
+## Project highlights
+
+### QuickCart — E-commerce SQL Analysis
+- Customers, orders, and products CSV source files
+- SQLite database loading and analysis notebooks
+- SQL joins, aggregations, filtering, grouping, and business questions
+- Reproducible database build script and reusable SQL query examples
+- Portfolio preview generated from the sample dataset
+
+**Sample snapshot:** 160 orders, 40 customers, and 24 products. Estimated sales are calculated as quantity × product price, less the order discount. This is illustrative sample-data analysis, not audited business revenue.
 
 ### SQL Basics with Python
-A beginner-friendly notebook demonstrating SQLite database creation, table operations, inserts, queries, updates, deletes, and reading SQL data with Pandas.
+A Jupyter notebook demonstrating SQLite connectivity and common SQL operations.
 
 ## Repository structure
 
@@ -17,33 +25,46 @@ quickcart/
   backup_csv_sources/
   insert.ipynb
   quickcart_analysis.ipynb
+  build_database.py
+  queries.sql
 sql-basics/
   sql.ipynb
-docs/
-  Data_Analyst_Assignment.pdf
+screenshots/
+  quickcart-analysis-preview.svg
 requirements.txt
 .gitignore
 ```
 
-## Setup
+## Tech stack
+Python · SQLite · SQL · Pandas · Jupyter Notebook
 
-Python 3.10+ is recommended.
+## Getting started
 
+```bash
+git clone https://github.com/borseharshal685-eng/SQL-Projects-Using-Python.git
+cd SQL-Projects-Using-Python
+python -m venv .venv
+```
+
+Windows PowerShell activation:
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install and launch:
 ```bash
 python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open the notebooks from their respective project folders. CSV paths should be relative to the QuickCart project folder.
+To rebuild the QuickCart database:
+```bash
+cd quickcart
+python build_database.py
+```
 
-## Data and privacy
+## Data privacy
+Customer display names have been pseudonymized in the public-ready sample. Do not add personal, confidential, or restricted information.
 
-Customer names in the public-ready sample have been pseudonymized. Do not add personal, confidential, or restricted data. The assignment PDF should only be published if redistribution is permitted.
-
-## Technologies
-
-- Python
-- SQLite
-- SQL
-- Pandas
-- Jupyter Notebook
+## Author
+**Borse Harshal** · [GitHub profile](https://github.com/borseharshal685-eng)
